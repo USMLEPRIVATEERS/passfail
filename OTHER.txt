@@ -1,71 +1,402 @@
-=== OTHER POSTS ===
-Total: 1 posts
+Total OTHER posts (anxiety, questions, study tips, waiting): 40
 
-================================================================================
+Post 1:
+    Link: https://www.reddit.com/r/step1/comments/1ozp9dq/tested_on_113/
+    Title: Tested on 11/3
+    Date: 17/11/2025, 16:10:18
+    Subreddit: r/step1
+
+    Content: Any chance of getting the results this Wednesday?? Whole exam felt like a blur😭 lots of 50/50’s and half the exam felt like making an educated guess. Terrified that I failed this. I need a miracle. Stats  NBME 27: 69 NBME 25: 64 NBME 28: 68 NBME 32: 71 (10 days before)
+    Comments: 1. User: I tested on 10/31 and feel the same way. I’m so scared but I hope we get the results on Wednesday and there is not a delay because of the holiday last week. The waiting is almost as bad as the time before the test. 1. User: Did your permit disappear 1. User: What means disappears...mine is there but couldn't download it 1. User: AI says that with disappearing it means you can’t reprint it. But it does not mean anything. You can’t print it anymore because you don’t need the scheduling permit anymore after you sat for the exam. 2. User: Im not sure what everybody means by disappearing of the permit. Is that referring to the eligibility period? Last time I checked it was still there. But I’m a little lost on the new my intealth account. Where can I look for the permit? 1. User: Is the permit the eligibility period thingy? 1. User: It’s under documents usually if it disappears it means your score is getting released that week 1. User: Thank you . I found it under “my cases “ and “USMLE application” and can’t print it anymore. But it is still there. Does it literally disappear from the account or just the printing option? And does that mean I will not see the test result this Wednesday? 2. User: I wasnt able to download last week and the results werent released.Tested on 31 2. User: Is it released on late Tuesday or Wednesday?  I tested on 5/11 and cannot wait anymore 1. User: Usually by 11am-12 on Wednesday 2. User: Tested on the same day!! Hope we can get our results to...
+
+
+Post 10:
+    Link: https://www.reddit.com/r/step1/comments/1onxa0i/help_study_tips_im_so_behind_and_have_forgotten/
+    Title: help!! study tips!! i'm so behind and have forgotten everything
+    Date: 04/11/2025, 00:42:43
+    Subreddit: r/step1
+
+    Content: i'm genuinely terrified because i have literally forgotten all of year one essentially (biochem, genetic, immuno, neuro, derm, cardio) and i feel like im going to fail.  please tell me the best way to start studying now, what to do over christmas break (2 weeks long) and then what to do as school starts back up and new content shows up. i struggle so much trying to relearn all the old stuff while learning the new stuff. i was really bad about staying ontop of anki. i'm gonna fail aren't i? :(   i'm an M2 taking step on June 15,2026
+    Comments: 1. User: boost 2. User: Anki anki anki Pathoma Sketchy micro and immune This should save you! 1. User: how far out would you recommend starting those? 3. User: Read through the whole FA/watch all B&amp;B/sketchy this winter break. Basically whatever resource works for you best stick to it and read it over and over this break. Keep up with Anki and do UWorld questions everyday when school starts again
+
+
+Post 17:
+    Link: https://www.reddit.com/r/step1/comments/1oi95km/nbme_advice_needed_scores_have_plateaued/
+    Title: Nbme advice needed. Scores have plateaued
+    Date: 28/10/2025, 10:19:49
+    Subreddit: r/step1
+
+    Content: My most recent scores  1-Nbme 26 retake 72%  2-Nbme 27 retake 70%  3-Uwsa1 61%   4-Nbme 25 71%  5-Nbme 30 69.5%   I guess what I'm really trying to say is how much marginal safety do i get with a 69-71 score? 68% on an nbme=196 approx. So does that mean i'm 3-4 questions away from failing? That looks like a thin margin to me  Nbme 28 and 29 were done 4-6m back. I just reviewed them for now. (Yes my prep is all over the place)  I plan on taking the remaining nbme 31-33 and a uwsa2.   If i keep scoring around 69-71, should i take the exam or postpone it until i hit 75%? I'm an IMG so naturally risk-averse.  Also should i give 10days after free120 to go through FA a-z? Someone gave me this advice
+    Comments: 1. User: Hello, i wish you best of the luck in your exam first of all you are ready for exam , you have more than passing level even with slight drop like 2 or 3 percent it is still very good scores and you can depend on them on passing the exams but there is some advice ( based on my experience with students ) : 1- review your incorrects carefully and if you have a problem with these concepts watch videos or chat gpt , i recommend dirty medicine videos for the weak topics also make flashcards for topics that is volatile and easily forgetten like lysosomal storage , brain tumors, glycogen storage disease ...etc ) 2- i don't know if you reviewed the nbmes that you mentioned in post but if you revise them so it will be incorrects only and in the next 2 nbmes , review all nbmes , the corrects and incorrect but focus on in corrects as i said in the previous advice 3- skip UWSA - no value at all ( u got nbmes !!! most updated ones so don't worry about that it will give you anxiety before the exam not more that  ) 4 - do free 120 - 7-5 days before exam. and try to repeat the revision for this exam on my experience there is some questions that is repeated from it so it is a free points from my point of view 5- Mehlman  --&gt; HY arrows , HY neurology , HY neuroanatomy , HY immunology ( very very important )  - 6- relax you have a good basics and you will pass but try to stay on this level by condensing your study till exam **If you gone through first aid before, no need actually -- ...
+
+
+Post 20:
+    Link: https://www.reddit.com/r/step1/comments/1odqrdx/how_can_i_streamline_my_study_methods/
+    Title: How can I streamline my study methods?
+    Date: 22/10/2025, 22:41:41
+    Subreddit: r/step1
+
+    Content: I started using bootcamp in the second half of 1st year and loved it. I officially began my step prep a few days ago using bootcamp's custom study schedule and it's been a struggle, to say the least. I'm finding it really difficult to manage 3-4 hours of content a day + U World questions + anki (especially as someone who didn't use anki at all during didactics). My attention span is really short; I usually study maybe 2-3 hours on a good day, so having to do all of this alongside my regular class schedule feels like death. I don't think my school has adequately prepared me for step, so I'm trying to make sure I learn everything I can now so that I don't fail in the future.  Are there any content areas that I can fully rely on DirtyMedicine and/or FirstAid for? Should I even bother with 4 hours a day of content while we're still in didactics? I currently have access to bootcamp, U World, and AMBOSS.
+    Comments: 1. User: Hey I wrote out a long winded answer and threw it into a chatter to make it legible: **This is just my opinion so please don’t take this as the best advice.** I think 4 hours a day of Step content while still in didactics is a lot. Right now, your focus should be on building a solid foundation through good review and repetition, rather than grinding through question banks. Ideally, you’re: * Doing **lots of active learning** while you review content (ask yourself if you got out, does that make sense, try to explain things, maybe walk around and think). * Keeping **Anki within a reasonable daily limit**. Avoid burnout by being selective about cards. Suspend trash cards or ones that test minutiae that aren’t currently useful. * Using **UWorld** *after* you’ve learned the material, as a way to **test and supplement** your understanding — not as the main learning method (really make sure it's a supplement and not the main course). When you *do* get to UWorld, start with **untimed tutor mode**, and just use it as a check-in to see if your content review and Anki are working. If you can get through a block like that without zoning out or burning out, that’s great. Idk how many questions to aim for a day, I think it just depends on how long its taking you to do them and review them well. But don’t feel like you need to go too hard on questions yet — that time will come later. * **DirtyMedicine:** I don’t think there’s any content area you can *fully* rely on from him alone....
+
+
+Post 27:
+    Link: https://www.reddit.com/r/step1/comments/1ocfc5g/october_8th_results/
+    Title: october 8th results
+    Date: 21/10/2025, 12:02:16
+    Subreddit: r/step1
+
+    Content: did fsmb work for last week results? it's showing me that score report is not available but there isn't a section for the date of score report or a pass/fail. should i be expecting the results tomorrow?? thank you!
+    Comments: 1. User: Hi FSMB didn't work. I got a mail. 1. User: When did you get the mail exactly 1. User: [deleted] 1. User: Sorry I mean the time 1. User: Hi! Sorry, replied to the wrong comment. My exam was Oct 3rd. And I got the mail around 10-11 EST I think. 2. User: When was your exam? 3. User: When did you get the mail exactly 1. User: About 11 am EST 2. User: Waiting on the result, not a single idea or a sign if i'm gonna get it tomorrow 3. User: I took the test on 02/10 and got the result last week. 1. User: congratulations! were you able to use the fsmb trick? 1. User: No there was just a relase date few hrs(i dont remember) prior to the result(9:10 AM on EST) 4. User: tested on 8th too 5. User: Tested on 8th too, are we getting the results today? 1. User: yes!! make sure to check intealth 6. User: Tested on 8/10. Where should i expect results on my intealth? Under my documents or cases? 1. User: in services go to ecfmg certification and then there's a place called exam results there should be a pdf link
+
+
+Post 31:
+    Link: https://www.reddit.com/r/step1/comments/1oaxorh/past_eligibility_period_exam_rescheduling/
+    Title: Past eligibility period exam rescheduling
+    Date: 19/10/2025, 15:50:35
+    Subreddit: r/step1
+
+    Content: Hello everyone,  Did anyone recently have an experience with changing the Step 1 schedule/scheduling the exam over, PAST the extended eligibility period? Specifically IMGs  I am thinking of doing it and am interested in whether I'll need to do my 183 form again, credentials verification, etc. My current, already extended, eligibility period ends on October 31st.  Exam is scheduled for October 30, free 120 on October 23rd, but I am extremely worried, as I just had my 31st NBME and got only 68% and I'm panicking that I will fail on the real deal. (for reference: 30 – 76%, 29 – 72%, 28 – 66%, 27 – 72%, UWSA 1 – 61%) Prediction on Amboss is 228 (99%).  Thanks a lot in advance
+    Comments: 1. User: Ur scores are good a 2-3 dip on specific form is normal 2. User: I would like to know too. Same situation. Please please let me know if you get any information regarding this. Also I think that we have to wait for a month after extended triad to apply for a fresh one.
+
+
+Post 34:
+    Link: https://www.reddit.com/r/step1/comments/1o9jqoh/amboss_score/
+    Title: Amboss score
+    Date: 17/10/2025, 23:05:04
+    Subreddit: r/step1
+
+    Content: Hey guys, I’m a 3rd year non-US IMG (6 year program) planning to take the USMLE Step 1 around April–May. My main resources until recently were BnB, Sketchy, and Anki. I just started the AMBOSS Qbank and I’m doing it system-wise, scoring between 82–97% per block (average around 90%). I wanted to ask if this is considered a good score, and if it means I can give the exam earlier so I can start shifting my focus toward building a stronger foundation for Step 2, since Step 1 is now pass/fail.
+    Comments: 1. User: These are great scores and show you are ready.Do the nbmes 27 till 32 and free 120.The scores will tell you your readiness.If you are scoring above 65-70 % in them, you are good. But let me tell you, if you hv a good foundation of step 1 only then you can do well in step 2. Best of luck! 2. User: How’s your Uworld scores like ? 1. User: Amboss is my first qbank, never did uworld
+
+
+Post 35:
+    Link: https://www.reddit.com/r/step1/comments/1o921pp/what_is_going_on/
+    Title: What is going on?
+    Date: 17/10/2025, 10:58:02
+    Subreddit: r/step1
+
+    Content: I am waiting for my result and these posts with students scoring in 70-80s on nbmes and still  failing step 1 is making me want to vomit out of anxiety. I can't help but feel things are gonna go south.
+    Comments: 1. User: Sameee!! Iam waiting for my results and just encountered such post. I just had a melt down. I reallyyy reallllyyyy realllyy pray for the pass😭😭😭🤲🤲🤲🤲 1. User: Praying for both of us. 2. User: sameeeeee 3. User: SAMEEEEEEEEE 4. User: Super anxious now. 5. User: You saw posts of people scoring 70-80 and faoling ? All what I see is 60 70 1. User: one had 70-80 too i guess 1. User: I just seen it It's crazy as shit all we could do right now is pray nothing we could do 6. User: SAMEE I have 2 weeks to go at least, so scared! 7. User: Ditto 8. User: Not very reliable what you read on Reddit…
+
+
+Post 47:
+    Link: https://www.reddit.com/r/step1/comments/1o3y3yp/69_on_free_120_exam_in_3_days_what_should_i_do/
+    Title: 69% on free 120, exam in 3 days, what should I do?
+    Date: 11/10/2025, 12:12:48
+    Subreddit: r/step1
+
+    Content: nbmes- 32- 71%, 31- 74%, 30- 76%, 27-29- 70-72%. Panicking hard right now, and I can't afford to delay, and can't afford to fail
+    Comments: 1. User: You're honestly fine. A 69% on Free 120 usually translates to a solid pass and your NBME averages (70–76%) are consistent and safe. Don’t panic, focus these next 3 days on reviewing your incorrects, high-yield systems, and weak areas from your NBMEs. Keep your sleep steady, and go in confident. You’re ready, your consistency in NBME show that :) 1. User: Okay man I hope you are right, I will do just that 2. User: You are ready my friend. Focus on your weaknesses. You got this. More than 66% is fine. 1. User: 69% tho 😭😭😭😭 granted I made silly mistakes or didn’t read the question carefully or a few but it’s such a blow, my confidence is at a low I am so scared of failing 3. User: You need a minimum of 85
+
+
+Post 50:
+    Link: https://www.reddit.com/r/step1/comments/1o232cl/discovered_a_hack/
+    Title: Discovered a HACK
+    Date: 09/10/2025, 08:10:34
+    Subreddit: r/step1
+
+    Content: Those having trouble while reapplying after eligibility period ends either after failing or no show. Theres a hack that worked for me.   WHEN THE OPTION COMES TO SELECT STEP 1 or 2 , suppose you are trying to book step 1 and error appears that OUR RECORDS SHOW THAT YOU ARE ALREADY REGISTERED.  All you have to do is to shift between step 1 and 2 again and again quickly, and after 3-4 time the page will open to select eligibility while your pointer on step1 .  THERE YOU GO ….. PROCEED ACCORDING TO DETAILS AND BOOK YOUR STEP 1 .   Thanks me later
+    Comments: 1. User: Hi Mr genuis and  Mr ethical Hacker Many thanks to you for bringing me out of limbo.. I was struggling for it for more than a month now. Using ur hack, I was able to register it finally. Wishing you lots of good luck for ur future usmle journey. Advice - The fast switching between step 1 and step 2 only worked on ipad for me as one has to do that manouver quickly. it failed on laptop atleast to me. 1. User: Haha Thank you!!!! 2. User: Did you paid your fees and everything went well? Just asking to be sure that nothing goes wrong for anyone. For me it went all good 1. User: Of course,  the biggest hurdle was choosing the exam, which u hv solved...thanks again 1. User: How much is it now please? 2. User: Do let others if this worked for you ( my extended eligibility ends in aug and still wasn’t able to book . But this trick helped me book . Alhamdullilah 1. User: Forget my naivety but this trick helped you reaplly again without paying or just helped you apply again because in the old website reapplying again was easy as you can apply again one day after your elegibilty end. 1. User: Just apply again 3. User: Suppose you are applying step 1 Click step 1 Then step 2 and quickly back to step 1 4. User: Is anyone still stuck on pending enrolment verification since 30+ days? 1. User: i am still stuck, they received my form 183 by mail but still no response 2. User: Me 1. User: Let me know when u get the permit 2. User: When they received ur form 183? 5. User: Thanks a ton b...
+
+
+Post 54:
+    Link: https://www.reddit.com/r/step1/comments/1o0g30n/i_need_an_advice/
+    Title: I need an advice
+    Date: 07/10/2025, 11:18:59
+    Subreddit: r/step1
+
+    Content: I took my Step 1 exam last Sunday the 5th of October and it was VERY VERY HARD and everytime I think about I have like a panic attack and maybe cry and I don't know what I will do till the results come out everytime I think about it I know I am failing and that I may have started the wrong path what should I do till my results come out  My last scores  Nbme 28 73% 29 76% 30 82% 31 78.5% Free120 76.7% 26 82% What should I do till the results come out I am going mad and I will my mind before the results come should I start step 2 studying or do anything  Is there any way I could get my results earlier
+    Comments: 1. User: But people say trust ur NBMES and u have higher nbme scores ..what do u think how could u be more prepared for that exam ....seeing these kind of posts makes me Soo anxious ...if despite good nbme scores ur not feeling confident on ur exam ..what could prepare u . I have my exam after 15 days 😭 1. User: I don't know my friend all I have to say to you is just focus on yourself and for now don't look at other people experience 1. User: [deleted] 1. User: why are you looking at reddit right now, i know it’s tempting but its not helpful. trust your prep and keep calm. anxiety itself is a problem not the solution so try not to let it settle in at this stage when you need to have calm nerves 2. User: I think you'll do well. Give yourself permission to take a day off from thinking. Do something you like to do outside of studying and if it stresses you that much go on a run. 1. User: Thank you , I will try 3. User: I remember feeling the same waiting for my Step 1 pass about a year ago. My nbmes were similar to yours and yes, the exam feels a lot diferent from any other question type. You will be fine, even with lowers nbmes you would be fine too 1. User: Thank you 4. User: When are you gonna get the result? 1. User: I don't know next wensday or the wensday after it 1. User: Is It like weeks after everytime? 1. User: I don't understand what do you mean after everytime
+
+
+Post 73:
+    Link: https://www.reddit.com/r/step1/comments/1nnbdrn/helpp_exam_in_3dayss/
+    Title: HELPP! Exam in 3DAYSS
+    Date: 22/09/2025, 00:00:29
+    Subreddit: r/step1
+
+    Content: I have my exam in 3 days and I’m honestly so scared. I haven’t even done any NBMEs yet, and that makes me feel like I’m going to fail 100 percent. I know I have a decent base in FA, but I still have a lot of weak spots, like ANS drugs, muscle-nerve effects, and micro. Right now I’m just panicking and can’t think straight. The worst part is this is my last month on extension, so I can’t push it back or reschedule again. That’s why I’m feeling like such a terrible person, like I’ve ruined everything. I don’t know what to do, should I just not show up for the exam, or should I still go and attempt it? Please, I really need someone to guide me.
+    Comments: 1. User: Postpone man, just postpone, this is crazy person talk. I postponed 3 months from June to now and I'm crazy glad I did, this is not a test where you can take your chances without even having a little idea of how prepared you actually are 1. User: I can't dude, I already extended and I'm on my last month. it's either I show up in the exam or attempt it. 1. User: Man but you are going to fail, it doesn't make any sense, how could you possible be in such a situation. Don't show up, loose the money, thats the consequence of not preparing enough, you only did 40% uWORLD, and your strategy is probably wrong. If you are up to it, I can try to guide you through a method that actually work but don't waste your attempt if you are scoring 40s on uWORLD blocks, you should be scoring above 65 (70 in my opinion) consistently to pass the actual test. 1. User: I will send my report after results 1. User: ![gif](giphy|7A4zkWeMXlZqgnTKtJ) 2. User: What’s the method that actually work 3. User: I got p bro 1. User: DUUUUDE YOU DID??? MY MAN, Congratulations, I'm truly happy for you 1. User: Thank you 😊 2. User: i haven’t taken the exam yet but for the sake of not having a potential F, postpone please, you haven’t taken any NBMEs, you haven’t finished micro and you havent finished your pass of U world, do not take the risk and at least establish your baseline score with an nbme and go from there, if you score well, reschedule it whenever you want but don’t take the risk already as a Non ...
+
+
+Post 75:
+    Link: https://www.reddit.com/r/step1/comments/1nmrh46/help_needed/
+    Title: Help needed!
+    Date: 21/09/2025, 10:06:27
+    Subreddit: r/step1
+
+    Content: I am done with my first pass and 4 nbmes. NBME 25= 57% NBME 27= 58% NBME 26= 68% NBME 28= 65%. The main issue that i am facing is that i feel lack of knowledge. i grasp the bigger picture and cant remember the details no matter what. what should be my way forward from here? Should I pick FA and start memorising everything (although i tried and failed doing so) or is there an efficient way?
+    Comments: 1. User: Look up spaced repetition or try reaching out to studyplanpros 1. User: good advice! will surely try this. 2. User: Guys, is there anyway we can make our nbmes into anki cards !? 3. User: How did you improve nbme scores? 1. User: i revised general (biochem, micro, immuno and incorrects from previous nbmes).
+
+
+Post 76:
+    Link: https://www.reddit.com/r/step1/comments/1nlvp74/postpone_or_go_for_it/
+    Title: POSTPONE or GO FOR IT?
+    Date: 20/09/2025, 08:26:43
+    Subreddit: r/step1
+
+    Content: gave NBME 31 today and got a 69 percent...its the same score i got on NBME 30 which i gave 5 days ago. My exam is in 8 days but im not planning on studying the 8th day so basicaly have 1 week to do nbme 32 and the new free 120.Any advice would be appreciated. my other NBMEs are 26 62% 27 70% 28 66% 29 71 % 30 69% 31 69%. im not improving even tho i thoroughy review my nbmes but as its final stage of my prep im just looking for any helpful advice from my PEERS. some people from my clg with higher test scores actually failed thats why im abit skeptical.
+    Comments: 1. User: You have 4 NBMEs above passing which is a good indicator! You can focus on the high yield stuff in the next 7 days and pass! 1. User: thank you so much for the appreciation and motivation.Can you please help me in informing me as to what things outside of FA is imp..like i plan on doing mehlman HY risk factors pdf and HY pathology but other then that if u have any suggestions.If not still thank you for the reply 2. User: I think you are good to go. Ask Jesus for calmness and go pass! 3. User: Go, postposting also means more time to forget old things and there is risk of burn out. Do you best during this days, you will pass 4. User: Did you pass? 5. User: Exams are TAKEN not given..Jesus Christ
+
+
+Post 78:
+    Link: https://www.reddit.com/r/step1/comments/1njr5pp/how_to_improve_is_step_really_for_me_or_should_i/
+    Title: How to improve? Is step really for me or should I give it up? 😩
+    Date: 17/09/2025, 19:22:08
+    Subreddit: r/step1
+
+    Content: I’m a recent grad and i’ve been studying on and off for the step for 2 years (would get distracted by med school exams etc) but i’ve been dedicating my time for the past 1-2 months just to focus on the step.   Unfortunately, i’ve been failing all my UW blocks consistently, back to back and it’s extremely frustrating and exhausting. And by failing I mean getting 10/40, failing THAT bad. I’m done w 56% UW and was initially aiming to do step in November. I also attempted NBME 25 a few weeks ago and scored 37%. I’m so frustrated atp that I just wanna give up and never study for this exam ever again. Maybe it’s just not for me. Everyone’s been telling me to use UW as a learning tool but when does it actually get any better? 😔   What am I missing? Any advice or tips would be greatly appreciated, especially if you were in a similar situation. ☹️
+    Comments: 1. User: I think maybe you need to work more on foundational knowledge, if youre getting 10/40 consistently on UW sounds to me that there are a lot of knowledge gaps. I was getting late 40s on UW consistently and was also frustrated until I decided to take a break from UW entirely and just study FA/watch videos/anki cards/whatever study method is most efficient for you (for me it was First aid physical copy to write on the pages and sketchy for memorization heavy topics and a little bit (barely) supplementation with anki (I hate anki) then after a month restarted UW and was consistently getting early 60s and improving much faster 2. User: Damn! I'm in the same boat! Any advice would be great 😭😭 3. User: You doing anki?
+
+
+Post 81:
+    Link: https://www.reddit.com/r/step1/comments/1nhrjfx/have_no_idea_how_to_calculate_3_digit_scores_is/
+    Title: Have no idea how to calculate 3 digit scores, is this accurate?
+    Date: 15/09/2025, 14:02:37
+    Subreddit: r/step1
+
+    Content: Hey so I’m taking step 1 in 5 days and these are my scores so far, im taking free120 on Wednesday and either NBME29 or UWSA2 today. I’m super anxious and like wanted to see if I could convert my raw percentages to 3 digits for peace of mind but have no idea how to that. I asked ChatGPT and this is what it said! I’m asking if anyone knows if these are accurate, since I thought they would be lower like around 219   I know they don’t really matter that much cause exam is pass fail but I’m just trying to build some confidence so I can trust my NBMEs cause I keep having anxiety attacks everyday 🫩
+    Comments: 1. User: Why would you want 3 digit scores for step 1? Hasn’t been used for a couple years now 1. User: Im just trying to like build some confidence cause I know the cut off is usually around 190 and I’m having trouble trusting my percentages since I’m not used to like scoring this low on tests, I feel kinda stupid but I keep seeing everyone talk about the 190 mark and just wanna compare where I’m at with that. TBH I think it’s more anxiety than anything idek just lowkey freaking out 1. User: No one can give you an accurate 3 digit converter at this point if I’m being honest. I think predict my step score might have one but not sure if it’s accurate https://pmss.website 2. User: the 3 digit is useless nowadays bro just focus on getting &gt;60% 1. User: I'm doing some offline nbmes, what should be the % to aim for a pass? 3. User: You are ready 1. User: Aah thanks so much!!! 4. User: Amboss has a [Score Predictor](https://support.amboss.com/hc/en-us/articles/25051203159313-Score-Predictor) that you can use to estimate your likelihood of passing while considering results from multiple exams and when you took them. 1. User: Just used it! Do you think it’s accurate?? 1. User: Yes 5. User: Is this for step 2 or step 1? 1. User: Step1! Just tryna get the 3 digit score so I can compare to the cut off which is supposedly 196 1. User: Above 196 out of 280 is pass? 6. User: 80% correct on STEP 1 was approximately the old average score of around 231 7. User: Did u pass?
+
+
+Post 86:
+    Link: https://www.reddit.com/r/step1/comments/1nevnxt/the_situation_around_me_made_it_difficult_for_me/
+    Title: The situation around me made it difficult for me to study the whole last week, exam in 1 week.
+    Date: 12/09/2025, 03:15:49
+    Subreddit: r/step1
+
+    Content: https://preview.redd.it/zrh1crl4eoof1.png?width=1920&amp;format=png&amp;auto=webp&amp;s=59c532d6d8361352208ba68b2ef232d43367f4a7  My preparation was going well until significant civil unrest began in my country and it got difficult to study. No excuses, ultimately I am responsible for myself.  I haven't studied last week and my exam is next week. I know that all my scores have been what NBME considers 99% chance of passing but I can't shake off the fact that I might fail because I've forgotten everything I learned and that the actual exam will be a lot different from the NBMEs.  I took an NBME yesterday and my score dropped. I felt like I forgot some facts; brain fog was also a factor. Scores have been stagnating or dropping for a while.  I need advice. My plan is to do NBME 31 today, 32 tomorrow and free120 after a day's gap. Has anyone been in this situation before?  What might the optimal plan this last week be for me?  EDIT: Just got 80.5% on NBME 31. I'VE STILL GOT IT.
+    Comments: 1. User: Omg can you share the link for the spreadsheet? Also you’ve got this! 1. User: [https://limewire.com/d/DObEC#zN3gxFWSNi](https://limewire.com/d/DObEC#zN3gxFWSNi) You can download it from here and put in your practice test dates and number of incorrects for each. 2. User: You are more than ready 3. User: you are ready, just review you'll be fine 4. User: how did you calculate the 3 digit score? 1. User: [https://www.reddit.com/r/step1/comments/mvtnma/new\_nbmes\_offline\_score\_converter\_graphs/](https://www.reddit.com/r/step1/comments/mvtnma/new_nbmes_offline_score_converter_graphs/) I love statistics and data so much. Just made these into excel formulae. 5. User: I just took nbme 30 &amp; my score dropped too 😢 1. User: Do 31 and get back up then. 6. User: you have very short gaps between nbmes so my question is do you review your wrongs only? &amp; what else do you do betw nbmes? 1. User: Wrongs only and that too barely, which is why they are within the same 95% CI. The standard error estimate on NBME forms is around 4-5%. So the scores are statistically the same.
+
+
+Post 97:
+    Link: https://www.reddit.com/r/step1/comments/1nab6o6/feeling_down_abt_nbme_scores/
+    Title: feeling down abt NBME scores 😓
+    Date: 06/09/2025, 18:21:33
+    Subreddit: r/step1
+
+    Content: hi guys, im feeling really upset rn. i took NBME 27 and scored 69%. i took NBME 26 a few days back and it was 68%. do you think ill be able to take the exam in 1 month/4 weeks? im super stressed out bc i need to take this exam in 1 month. what do i need to do in this 1 month to be ready for my exam? 😞😞 (apart from reviewing NBMEs since i plan on doing that anyway)  (for context, i completed 80ish% of UW. i was left with genetics, biochem, microbio blocks but my subscription expired. i had an average of 59%). idk why im constantly stuck in the 60s. ik these scores aren’t bad but it’s not enough. im an IMG and i can’t afford (quite literally) failing 😓 need help pls 😭😭😭
+    Comments: 1. User: hey these are really great score as u r constantly getting in late 60s i think u r safe. i have similar score in uw but i am failing nbme. if possible can u tell me how r u studying now! 2. User: first of all it is good score, but if you feel u dont improving I also had same problem, what I did was investing my time in reviewing mistakes. I used to read about every mistake and every distractor why distractors are wrong and why correct answer is correct. I used to watch videos or read something from library from Lecturio of do flashcards about topics I had some gaps. I know it is time consuming but it helped me a lot and Lecturio helped my to focus on high yield things on every topic, there are other platforms like amboss or Rx but i feel like there are too much detiles in amboss which confuses me 3. User: Use pdfs
+
+
+Post 99:
+    Link: https://www.reddit.com/r/step1/comments/1n81w3u/starting_usmle_step1_prep_need_advice/
+    Title: Starting USMLE Step-1 prep, need advice
+    Date: 04/09/2025, 02:37:45
+    Subreddit: r/step1
+
+    Content: Hello everyone,  I had given up on my dream of residency after some major life problems and made the mistake of attempting step 1 during these issues twice and failing. Now that i am in a better place, i realized i deserve to give myself a fair chance. So now after being out of touch for about 4 years, I am preparing to restart my USMLE Step 1 journey and would greatly appreciate structured guidance.  I feel I need help with almost everything since i have to start from the very beginning, from selecting the right resources to creating an effective study plan.  Specifically, I would like advice on:  • The best resources for building a strong foundation (texts, question banks, review materials).  • How to structure a daily and weekly schedule to balance content review with practice questions.  •Strategies for identifying and strengthening weak areas.  •Common mistakes to avoid when preparing.  If anyone has experience restarting Step 1 prep after a break, your insights would be especially valuable.  Thank you in advance for your guidance and support.
+    Comments: 1. User: I would strongly suggest using Mehlman Q bank!! I have written the NBME/Step 1 and multiple shelf exams now and my score has gone up significantly using his q bank for my shelf exams. He tailors his concepts and questions to the NBME exams and explains things soooo good! He compares how they try to trick you on the exam and the differentials between different topics. He also has questions on risk factors and you can break down the questions by systems which I have never seen elsewhere. Some students I tutor in Step 1 have been using it as well and were able to pass their NBME exam! You can also use my code to save 20%. NOV2025Kristen20%OFF
+
+
+Post 106:
+    Link: https://www.reddit.com/r/step1/comments/1n59ueg/just_another_write_up/
+    Title: Just another write up
+    Date: 31/08/2025, 20:52:57
+    Subreddit: r/step1
+
+    Content: DO student who studies just to pass, I am not a hardo. Passed both step and level 1. I hope this helps someone. I started serious studying in February. Dedicated started end of April. In the end of May I took comlex and scheduled step 1, 2 weeks later. I focused on comlex so truelearn was my main question bank. UWorld was used to cover weak spots I noticed after taking comlex. I was really burnt out after comlex and it showed in my nbme scores. I sat at 59-61 for 3 weeks. After a lot of thinking and advice from people I decided to postpone my exam go on “vacation.” It did not feel like vacation to be honest, step was in the back of my mind. Ultimately it actually helped. It was July when I got back to studying. I reviewed the nbmes I took. I had to balance studying and starting rotations. My last nbme was 68% (27). I figured this was going to be as good as it was going to get.  The exam (July 2025): it was insane. People have told me it’s hard, I didn’t truly understand until I took it. I had to fight for every point. While formatting is like the new free 120 the difficulty is not the same imo. I flagged many questions and had no time on any section to go back to review. By the end I thought I definitely failed  Final thoughts: It seems you just gotta trust your scores. If they are consistent and at least 65 that should be good enough. Hitting 70 would obviously a safer margin but I don’t think someone should be discouraged if they aren’t reaching 70s (no one come for me that’s just my opinion). Lastly don’t underestimate burn out. My score jumped so much after taking a break. I HATED having to postpone my exam. I really tried not to but ultimately I knew I had to. Do what you gotta do and trust your gut. People will advise you to take it not take it but you know yourself and need to make that decision  Question banks: 30% UWorld average 40% Truelearn 90% average 50%  Resources: First aid - the only sections I really went through were cardio, pulm, msk/derm. I had to reread biochem/genetics/immuno section a lot Dirty medicine - biochem, random topics Pathoma - 1-3 Randy Neil- biostats, ethics, communication videos sketchy micro and pharm RELUCTANTLY anki- soze, duke,  pepper; note these decks were not done to completion, I started using anki in February  NBMEs in order taken: 28 52% | 29 60% | 30 59% | 31 61% | new free 120 59% | 27 68% | old free 120 65%
+    Comments: 1. User: Hi! Congrats on passing! Just want to ask, what did you think helped you in passing? and what topics were heavily tested on your form? :) 1. User: My biggest challenge was getting used how things were worded on nbmes compared comlex.  content-wise I feel like both exams are similar they’re just different flavors of vague and format. So for me thoroughly reviewing my nbmes and going through my incorrects is what helped the most. By doing this I also started to notice topics that were repeatedly tested. The new free 120 is also a must because most of the topics tested there, you can expect on your exam. My exam was repro/endo, pulm/renal and heme heavy 2. User: Thank you, this is so helpful. Nay Allah bless you!! 3. User: hlw,[congratullations.how](http://congratullations.how) many days you did random uworld block? 1. User: I only did random UWorld blocks of 40 a day in January and February but I realized it didn’t really help me so I stopped. What worked for me was focused blocks of 1 maybe 2 systems. My mixed practice came from the nbmes 4. User: I have my exam in 15 days and your write up made me feel so much better. I keep self doubting myself. All my nbme scores are above 60 and the latest ones above 65. But I am so scared of the exam. I feel like I don't remember stuff. I feel extremely burned out. And the length of question stems plus the vagueness that I've been hearing about is scaring me so bad 5. User: What was your strategy between nbmes? What did you do ex...
+
+
+Post 108:
+    Link: https://www.reddit.com/r/step1/comments/1n523u2/nbmesa_score_conversion/
+    Title: NBMESA SCORE CONVERSION
+    Date: 31/08/2025, 15:25:58
+    Subreddit: r/step1
+
+    Content: Hi guys. My exam is in two weeks. I am above passing threeshold, but i want to know my level. I did my research but i find different conversions of nbme EPC scores to actual scores. I think there were sides that convered the scores but now that's pass/fail it's different, and these sides are not accurate or something like that. Can someone help me with that?
+    Comments: 1. User: i asked chatgbt cz i dont guess these site will give u r level if u r on the lower end or at the high end so ur 85% will be abt mid 250
+
+
+Post 114:
+    Link: https://www.reddit.com/r/step1/comments/1n24pi1/my_step1_journey_you_can_do_it/
+    Title: My step1 journey - You can do it! :)
+    Date: 28/08/2025, 03:20:15
+    Subreddit: r/step1
+
+    Content: I am a student from Europe. I’d like to share my little journey here, because reading other people’s experiences really helped me a lot. First of all: The exam is doable! I know it doesn’t feel that way during preparation sometimes, but I think that feeling is completely normal.  I had a total preparation time of 4 months. Before that, I hadn’t really studied actively for the USMLE. Those 4 months were mentally next level for me. I struggled with self-doubt and a constant fear of failing. So, I pushed myself every single day to stick to my study plan.  And it worked!  Right after the exam, I honestly didn’t feel anything. I just felt empty. You put everything into it for months, and then suddenly it’s over.  But again: It is doable! 😊 Please feel free to reach out if I can support you in any way. Whether it’s study plans or any other kind of support, I’m happy to help—just reach out! I got so much encouragement from Reddit, and I’d love to give something back.  You will get this! 🙏🏻
+    Comments: 1. User: many congratulations! how did u go about the last 20 days? 1. User: Thank u! 😊 In the last 20–30 days, I focused on taking NBMEs and reviewing them. During the final 5 days, I only repeated my Anki cards :) 1. User: Thank you that was super helpful ! Did you do nbmes 25-31 ? Also are you done with med school I am a graduate and I have scheduled my exam 4 months form now and just started studying so seeing this post today made me very hopeful ! 1. User: Yes I did 25-31 and the new and old free120 :) Best of luck. If you have any other questions, just let me know😊 2. User: [deleted] 1. User: Sure :) I went through the Sketchy Anki cards for Pharmacology (you can find them online and on Reddit). I also worked on Mehlman’s Arrows, the Risk Factors, and finally the Rapid Review (FA). 3. User: did you ever read through first aid? 1. User: Yes :) I found First Aid to be a great summary, and I used it alongside Bootcamp. I relied on Bootcamp to really understand the topics, and I reviewed them in First Aid while working through UWorld :) 1. User: nice, congrats btw, the reason i asked is because a lot of people mention they read first aid passively whereas i use it as a review, did you find going through it multiple times useful? 1. User: For me personally, passive reading didn’t help much. I mostly used First Aid for review and studied it alongside UWorld :) I think going through questions with First Aid helped me the most 2. User: Hey can u share your exact schedule .. I a...
+
+
+Post 115:
+    Link: https://www.reddit.com/r/step1/comments/1n1teco/4_months_of_prep_and_nbme_scores_averaging_at_65/
+    Title: 4 months of prep and nbme scores averaging at 65% with horrible work ethic.
+    Date: 27/08/2025, 18:15:53
+    Subreddit: r/step1
+
+    Content: Got my result today and I cried for 10 min straight. This is gonna be a very unorthodox and long read but I’m sure some people with an attitude as damaging as mine somehow end up in med school and start to hate themselves. This is not me trying to make this and my scores a precedent or even ask you to follow any advice(you’ll know why soon)  I did not have a strong or even average scores in med school, so barely any foundation. I did my first pass of uworld along with bnb and FA- system wise for 3 months, revision with incorrects for the next 3-4 weeks, then did sketchy for the first ever time and finished it in 4 days(TERRIBLE MISTAKE) Yes, i just read micro for the first time when I had only 2 weeks left for the exam cus I dreaded it all along, up until then I overlooked and guessed every micro question during my prep. Started my nbmes in August and gave them consequently in a span of 10 days.  Nbme25- 58% - 08/01  Nbme26- 62% - 08/02  Nbme27- 60% - 08/03  Nbme28- 62% - 08/04  Nbme29- 65% - 08/05  Nbme30- 67% - 08/06  Nbme31- 62% - 08/07  Uwsa1- 56% - 08/08  Uwsa2-55% - 08/09  Free120- 62% - 08/10  Yes I did pass at the end by the grace of almighty.  The reason I took my tests so close together and towards the end was because I was afraid of seeing a low score which would damage my fragile ego, instead of just being able to take the damn feedback. Since I was in preschool I have always been this gifted kid who put in minimal efforts and got the best results, which highly inflated my ego, and I thought that it would get me through life, but no. I got into an average med school and then I realised I actually have to put in the work to get the results that my potential deserves, but no, I managed to pass all exams studying at the last minute and cramming. So I never really learnt a lesson or knew how to actually study. I hardly changed my ways even during step 1 prep, I studied more of what I knew would make me feel better cus I couldn’t let my ego down by finding out what I didn’t know or something that would challenge my ego. I would study for 10-12 hours for 7 days and take a 5 day break cus I felt like I achieved too much. Then go back and realise I wasted a lot of time and mope about it for a day.   Days leading upto the exam, I knew I put in the hardwork but not the right way, but I also knew I had good test taking skills and couldn’t postpone my exam one more time, so I went for it.   I cried coming out of the centre and told my friends and family that I had failed and started looking for alternate paths and countries to do my PG.   Most gifted kids to the outside world seem like they are blessed, trust me uhhh-NOPE. We have unduly inflated ego and stubbornness even when we know we gotta change and most of them end up choosing the most difficult career to prove it to themselves and the world that they are the IT and that career is more often than not medicine.   I’m writing this ONLY and ONLY not because I have good advice to give but because no one talks about it and people don’t see/refuse to admit the internal battle they have with their false sense of confidence.   If you’ve read this far then you prolly relate, and all I ask of you is to be honest with yourself, do not judge yourself if you find yourself in a position that you need to put in more hardwork, it does not make you weaker. Give yourself the strength to see yourself fail and see yourself needing more work on your attitude. The USMLE steps aren’t about who has the most IQ(it def helps though) but it’s about consistency and not faking it in front of yourself.  When people say, “oh if only I studied like he/she does, I would be on the top” NO. SHUT YOUR DAMN MOUTH. He or she puts in the work that your precious self can’t handle. It IS the work you put in, the hours you lock in that makes you better than others.   YOU CAN MAKE UP FOR TALENT WITH HARDWORK, BUT YOU *CANNOT* MAKE UP FOR HARDWORK WITH TALENT.    All this was prolly a rant to you all about myself but I promised to change myself, if God showers His grace upon me to save me one more time. If anybody connects to this, I say this with love, just your luck and talent won’t get you very far, you will end up as an old sucker with disgust to yourself wishing how things would have gone if you were honest with yourself, it’s high time you change your ways.
+    Comments: 1. User: Congrats!! I just got the pass a few hours ago too!! And I kid you not, very very very similar experience. It's amazing you did all of UWorld. I barely did questions only through my friend's and only when my friend was doing it. We would do a Google Meet and solve questions. I thought I would fail. I was always so scared to do questions bcz I felt like it would hurt me. but we need to learn to bite the bullet. But also I love the drawings of sketchy and I would always watch them when I was "studying". like I would waste time watching those videos even though I already watched them so many times. I told god if he would save me one more time I would start working hard. We need to keep our promise. 1. User: I'm really happy for you. Yes we gotta keep up our promise. we got this!! 2. User: CONGRATULATIONS!!!! This write-up was so beautifully raw and I could feel the vulnerability within every line. I have chills just reading this and that's how you know you hit home. I love this for you 🥳🥺 1. User: Thank you 3. User: I really needed this because i am currently in your shoes, USWA 58%. I just cant seem to put in work because for some reason i believe that i always pass and i am talented enough like how i did at medschool and afterwards. I get distracted, waste time, attention less has become lower. Only because i cant sit and focus and work hard. My scores on uworld are very much like yours and i am getting frustrated now. I was even going to schedule but somehow the whol...
+
+
+Post 116:
+    Link: https://www.reddit.com/r/step1/comments/1n1t9sw/feel_like_i_failed/
+    Title: Feel like I failed
+    Date: 27/08/2025, 18:11:10
+    Subreddit: r/step1
+
+    Content: Just took the exam. 70% sure I failed. Maybe feel like I got a 30%. There was so much I didn’t know and so much that I studied hard and simply wasn’t on the test. Idk feel like I have to post this somewhere. This sucks.
+    Comments: 1. User: Did you sit 8/25/25 ? 1. User: No 8/27. 2. User: I just messaged you on chat. DM me. 2. User: Did u pass?
+
+
+Post 119:
+    Link: https://www.reddit.com/r/step1/comments/1myramk/haemonc/
+    Title: haem-onc
+    Date: 24/08/2025, 06:40:00
+    Subreddit: r/step1
+
+    Content: how high yield are the chemotherapeutics and biologic medications in step 1? I cant remember them for the life of me and almost always get them wrong despite doing well in all the other topics, I feel like if I fail it will be because of this specific topic.  any advice please?
+    Comments: 1. User: I literally asked chat gpt to make a table out of all drugs on chemo and whatever I should know, those pages are overwhelming. I don't know how right chat gpt is, but I'm pretty sure I cant memorize each chemo drug written in FA. So I'm just relying on the table chat gpt gave me for now.
+
 
 Post 121:
-
     Link: https://www.reddit.com/r/step1/comments/1my0o4e/30_highest_yield_step1_concepts_in_the_renal/
     Title: 30 Highest yield step-1 Concepts in the renal system
     Date: 23/08/2025, 09:52:44
     Subreddit: r/step1
-    
+
     Content: Hi everyone,  i'm sorry for the delay of releasing other systems  i was taking my step2 exam  check my previous posts for other systems  I recently finished my Step 2 exam and did every Qbank/NBME in all 3 steps more than twice.   Here are the **concepts I found repeat the most and show up the most on NBMEs.**  📌 *All the HY PDFs for Step 1 &amp; Step 2 are free on my website (link in Reddit bio). I’ll keep uploading more in the future.*  Here is the Link of the YouTube Video \[it has timestamps dw ;) and u can speed me by 2x if u are short on time\] : [https://youtu.be/AT3tvWaUzOo](https://youtu.be/AT3tvWaUzOo) and the PDFs are for free in my website  and here you go so you don't need to get out of the app to see it  1. **Drug taken + rash + eosinophilia** = Acute interstitial nephritis (**Type IV hypersensitivity**). 2. **Drug/contrast taken + muddy brown casts** = Acute tubular necrosis. 3. **Nephrotic:** fatty casts with proteinuria, but not RBC casts. **Nephritic:** proteinuria + RBC casts. 4. **Kid + proteinuria + periorbital edema** = Minimal change disease → give steroids. Light microscopy: no change; Electron microscopy: podocyte foot-process effacement (**extremely HY**). 5. **Kid with hematuria 1–2 days after URI** = IgA nephropathy (episodic). **\~2 weeks after sore throat/impetigo** = Post-streptococcal glomerulonephritis (**Type III**). **Rheumatic fever = Type II** (molecular mimicry). Both due to GAS. 6. **Membranous** → solid malignancy, Caucasian, Hepatitis B. **FSGS** → obesity, HIV, heroin, African ancestry, sickle cell. Both are nephrotic in adults. Differentiate by risk factors in vignette. 7. **Adult + hemoptysis + hematuria** = Goodpasture (anti-GBM; linear IF). **Boy (X-linked) “can’t see, can’t pee, can’t hear a bee”** = Alport (hereditary Type IV collagen defect; basket-weave). 8. **Platinum chemo, aminoglycosides, loop diuretics (esp. ethacrynic acid)** = oto/nephrotoxic. Ear + kidney involvement also in **Alport** due to Type IV collagen (different mechanism from drug toxicity). 9. **Renal tubular acidosis** = **normal anion gap (hyperchloremic) metabolic acidosis**. 10. **Thiazides cause hyper-GLUC:**  * Glucose * Lipids * Uric acid * Calcium  1. **Diabetes mellitus + proteinuria (albuminuria)** → give ACE inhibitor (or ARB) even if normotensive. 2. **Colicky pain radiates to loin→groin** = Kidney stone (most likely calcium oxalate). 3. **Kid with stones** = Cystine (hexagonal). **Kidney stone + UTI** = Struvite (ammonium magnesium phosphate), most often **Proteus** (then Klebsiella). 4. **Horseshoe kidney** = associated with Turner; fails to ascend due to **inferior mesenteric artery**. 5. **SMA compresses left renal vein (nutcracker)** → left-sided varicocele. Also seen in RCC invading renal vein/IVC. 6. **Renal embryology:**  * Pronephros → Mesonephros → **Metanephros (permanent)** * Metanephric mesenchyme → glomerulus → DCT * Ureteric bud → collecting ducts, calyces, pelvis, ureter  1. **Renal agenesis in utero** → oligohydramnios → **Potter sequence** (pulmonary hypoplasia + limb/facial anomalies). 2. **Clear cell RCC:** lipid/glycogen cells; from PCT; associated with **VHL (chr 3p)**. May secrete **EPO, PTHrP, ACTH, renin**. 3. **ADPKD (adults):** PKD1/PKD2; cysts in kidney + liver; berry aneurysms, MVP. **ARPKD (kids):** PKHD1 (fibrocystin); enlarged kidneys + congenital hepatic fibrosis. 4. **Loop diuretics:** hypokalemic metabolic **alkalosis**. **Spironolactone (K⁺-sparing):** hyperkalemic metabolic **acidosis**. 5. **Spironolactone side effect:** gynecomastia (also ketoconazole, cimetidine). 6. **Polyuria + normal glucose + dilute urine + concentrated serum** (even after water deprivation) = **Diabetes insipidus**.  * Central (e.g., head injury) → responds to ADH. * Nephrogenic (e.g., lithium) → no response.  1. **Polyuria + normal glucose + dilute urine + dilute serum** = **Primary polydipsia** (reverses with water deprivation). 2. **Diluted serum (hyponatremia) + concentrated urine** = **SIADH**. Causes: carbamazepine, SSRIs, small-cell lung cancer. 3. **Kid + abdominal mass not crossing midline** = Wilms tumor. **Neuroblastoma** → crosses midline, ↑HVA/VMA. 4. **ACE inhibitors:** dry cough, angioedema (↑ bradykinin). Switch to **ARBs** (block AT1 receptors; do not inactivate angiotensin II). **C1 esterase inhibitor deficiency** → hereditary angioedema (avoid ACEi). 5. **Most common cause of UTI = E. coli** (even in sexually active young females). Don’t pick **S. saprophyticus** unless nitrite-negative / Gram+. 6. **Acetazolamide** (carbonic anhydrase inhibitor) → metabolic acidosis. Uses: high altitude (offset resp alkalosis), acute angle-closure glaucoma (↓ IOP). 7. **PCT = highest ATP use.** RCC often arises from PCT cells. 8. **Dysuria + fever + costovertebral angle tenderness** = Pyelonephritis. **Dysuria + suprapubic tenderness without systemic symptoms** = Cystitis.
-    Comments:
-      1. User: 🫶
-    1. User: 🫶
-  2. User: Great information 🥹
-    1. User: thank u !
-  3. User: “Thanks for putting this together—super high-yield and easy to follow! Really appreciate the free PDFs and video, this makes renal way less overwhelming.”
-    1. User: thank you appreciate your words too much ! hope it helped
-  4. User: Remind me! 1 day!
-    1. User: I will be messaging you in 1 day on [**2025-08-24 16:03:14 UTC**](http://www.wolframalpha.com/input/?i=2025-08-24%2016:03:14%20UTC%20To%20Local%20Time) to remind you of [**this link**](https://www.reddit.com/r/step1/comments/1my0o4e/30_highest_yield_step1_concepts_in_the_renal/na9l3pq/?context=3)
-
-[**1 OTHERS CLICKED THIS LINK**](https://www.reddit.com/message/compose/?to=RemindMeBot&amp;subject=Reminder&amp;message=%5Bhttps%3A%2F%2Fwww.reddit.com%2Fr%2Fstep1%2Fcomments%2F1my0o4e%2F30_highest_yield_step1_concepts_in_the_renal%2Fna9l3pq%2F%5D%0A%0ARemindMe%21%202025-08-24%2016%3A03%3A14%20UTC) to send a PM to also be reminded and to reduce spam.
-
-^(Parent commenter can ) [^(delete this message to hide from others.)](https://www.reddit.com/message/compose/?to=RemindMeBot&amp;subject=Delete%20Comment&amp;message=Delete%21%201my0o4e)
-
-*****
-
-|[^(Info)](https://www.reddit.com/r/RemindMeBot/comments/e1bko7/remindmebot_info_v21/)|[^(Custom)](https://www.reddit.com/message/compose/?to=RemindMeBot&amp;subject=Reminder&amp;message=%5BLink%20or%20message%20inside%20square%20brackets%5D%0A%0ARemindMe%21%20Time%20period%20here)|[^(Your Reminders)](https://www.reddit.com/message/compose/?to=RemindMeBot&amp;subject=List%20Of%20Reminders&amp;message=MyReminders%21)|[^(Feedback)](https://www.reddit.com/message/compose/?to=Watchful1&amp;subject=RemindMeBot%20Feedback)|
-|-|-|-|-|
-  5. User: Thanks buddy!
-    1. User: glad it helped thank you !
-  6. User: Thanks mate! Keep up the good work.
-    1. User: thank you so much appreciate it !
-  7. User: Thanks alot. This is really helpful.
-    1. User: thank you for your kind words, much love
-  8. User: This is soo good Thank you so much❤️
-    1. User: thanks a ton  really glad it helped !
-  9. User: Greta info 🥺 thanks a ton
-    1. User: Glad it helped thank you so much
-  10. User: Remind me! 3 days!
-  11. User: This is really helpful thank you !!
-    1. User: Glad i could help , thank you !
-  12. User: Thank you 🙏
-    1. User: you are welcome Glad i could be of help!
-  13. User: KIU 👏🏻
-    1. User: &lt;3
-  14. User: In number 4. Minimal change disease requires NO TREATMENT as it is self limiting 
-Steroids used only in nephrotic syndrome of other types!
-
-The rest is lovely thank you
-    1. User: thank you so much , appreciate your input , actually this was a step2 part and i just subconsciously wrote it , and you are write minimal change is self-resolving , but recently we have been using steroids as it cause dramatic response in symptomatic patients, much love !
-      1. User: Oh! Hadn’t read about this thanks will keep in mind
-  15. User: You rock, man
-    1. User: thank you so much man !
-  16. User: Can I get all systems?
-    1. User: im trying to do most of them , thing is it takes some times for me to refine them , hopefully i will upload another one today
-  17. User: Thanks for sharing
-  18. User: I love this thank you so much for your hard work! 💕
-  19. User: Subscribe the channel for high yield step 1 reviews 
-https://youtu.be/brgxwbLMoYQ?si=UtocnHA8Ib5FcUIW
-  20. User: You’re godsend
-  21. User: Thank you!
-  22. User: Please I want you to tutor me for my exams.
+    Comments: 1. User: 🫶 1. User: 🫶 2. User: Great information 🥹 1. User: thank u ! 3. User: “Thanks for putting this together—super high-yield and easy to follow! Really appreciate the free PDFs and video, this makes renal way less overwhelming.” 1. User: thank you appreciate your words too much ! hope it helped 4. User: Remind me! 1 day! 1. User: I will be messaging you in 1 day on [**2025-08-24 16:03:14 UTC**](http://www.wolframalpha.com/input/?i=2025-08-24%2016:03:14%20UTC%20To%20Local%20Time) to remind you of [**this link**](https://www.reddit.com/r/step1/comments/1my0o4e/30_highest_yield_step1_concepts_in_the_renal/na9l3pq/?context=3) [**1 OTHERS CLICKED THIS LINK**](https://www.reddit.com/message/compose/?to=RemindMeBot&amp;subject=Reminder&amp;message=%5Bhttps%3A%2F%2Fwww.reddit.com%2Fr%2Fstep1%2Fcomments%2F1my0o4e%2F30_highest_yield_step1_concepts_in_the_renal%2Fna9l3pq%2F%5D%0A%0ARemindMe%21%202025-08-24%2016%3A03%3A14%20UTC) to send a PM to also be reminded and to reduce spam. ^(Parent commenter can ) [^(delete this message to hide from others.)](https://www.reddit.com/message/compose/?to=RemindMeBot&amp;subject=Delete%20Comment&amp;message=Delete%21%201my0o4e) ***** |[^(Info)](https://www.reddit.com/r/RemindMeBot/comments/e1bko7/remindmebot_info_v21/)|[^(Custom)](https://www.reddit.com/message/compose/?to=RemindMeBot&amp;subject=Reminder&amp;message=%5BLink%20or%20message%20inside%20square%20brackets%5D%0A%0ARemindMe%21%20Time%20period%20here)|[^(Your Reminders)](https://www.re...
 
 
+Post 125:
+    Link: https://www.reddit.com/r/step1/comments/1mwd7jb/the_reason_why_you_cant_download_your_score/
+    Title: The reason why you can‘t download your score report right now
+    Date: 21/08/2025, 11:54:14
+    Subreddit: r/step1
+
+    Content: A lot of you got the email today that your Step 1 score report is available, but the download button on MyIntealth doesn’t work. Here’s what’s going on behind the scenes:  When you click “Download,” MyIntealth doesn’t actually store your PDF itself. Instead, it’s supposed to send a secure request to NBME’s servers, which are the ones that generate and host the score report file. Normally, MyIntealth acts as a middleman – it calls NBME, gets the PDF, and then passes it back to you.  Right now, that request is failing. The system is built on Salesforce, and the error message says:  “System.CalloutException – Unauthorized endpoint… please check Remote Site Settings.”  That basically means Salesforce (which powers MyIntealth) has not been told it’s “allowed” to talk to the NBME server. Because of that misconfiguration, every time the portal tries to fetch your PDF, it gets blocked. That’s why all we see is javascript:void(0) – the request dies before any file comes back.  So to be clear: - Your score report is already generated and sitting on NBME’s system (the request includes your unique docId + encCode). - MyIntealth can’t deliver it to you, because their system isn’t authorized to reach that endpoint. - This is entirely a server-side config issue – nothing you can fix by switching browsers, devices, or clearing cache.  The fix is simple on their end: they need to update Salesforce’s Remote Site Settings so the NBME endpoint is trusted. Once they do, the download links will start working for everyone immediately. Until then, you just have to wait – it’s not an individual problem, it’s a global one.  UPDATE: They have just made the NBME endpoint accessible to everyone - you can directly paste the link of your stored file in your browser to directly access your report!! Just do what an absolute legend describes in this post:  https://www.reddit.com/r/step1/comments/1mwdgri/heres_how_you_can_download_your_report/?utm_source=share&amp;utm_medium=mweb3x&amp;utm_name=mweb3xcss&amp;utm_term=1&amp;utm_content=share_button
+    Comments: 1. User: YO BETTER THAN MYINTEALTH PROGRAMMER 2. User: Oh my god this is unbelievable Like, wtf are they doing over there First the delay, and now you can’t even access it 1. User: Please help me I am unable download step 2 report , it only download step 1 3. User: When a med student is more proficient at simple programming than professional programmers 4. User: Could you please let them know that haha 5. User: thank you for this info! how do i let them know this LOL 1. User: Literally email it to them 6. User: Aye get this man on board for myintealth 7. User: so this means another couple of.days wait till they fix their issue? 8. User: I got it! kinda hard to find this link but got PASS! 1. User: If someone wants to try I will try to explain here [http://apps.nbme.org/ddsrequest/prod/RetrieveDocument.do?attachment=Y&amp;clientId=ECFMG&amp;ddsDocId=XXX&amp;encCode=XXX](http://apps.nbme.org/ddsrequest/prod/RetrieveDocument.do?attachment=Y&amp;clientId=ECFMG&amp;ddsDocId=XXX&amp;encCode=XXX) This is the link, you just need to replace the XXX in DocId and encCode. To find them go to inspect the page and go to network and use to search function with DocId or encCode and you will probably find your values 1. User: how do i find the  values. Where is "inspect the page" 1. User: Right click on the screen of the browser (probably the last option that shows). Of course it depends on the language of your browser 2. User: THANK YOU SO MUCH IT WORKED, HAD TO WAIT A WHOLE DAY I FELT LIKE ...
 
 
-================================================================================
+Post 126:
+    Link: https://www.reddit.com/r/step1/comments/1mw9z7x/need_help_with_a_study_plan_for_step_1_freaking/
+    Title: Need help with a Study plan for STEP 1- Freaking out
+    Date: 21/08/2025, 09:47:27
+    Subreddit: r/step1
+
+    Content: Last day I have to take the exam is March 1.   I am still in preclinical, our dedicated starts in early January but I plan on starting right after my finals end Dec 22.  This summer I did sketchy micro, plus the Anki and then Uworld 10 questions M-F. I stopped that Anki to focus on the current blocks, but still doing Uworld.   We took an NBME in May before summer, I got a 29%. Feeling pretty discouraged. My Uworld averages are like 20-40%, sometimes I’ll score 60%.   Feel like I forgot everything from M1, and feel like I’m gonna fail STEP.   Just need some advice from you all about a study plan. I’m a USMD btw
+    Comments: 1. User: Hey, shoot me a DM and we can talk if you'd like. There's a lot that goes into making a study plan and I think I have some things that could help having taken some extra time to figure things out for myself and having been a pretty average medical student and below average standardized exam test taker. It's a good thing youve been doing sketchy and some anki and uworld. Try going to the "Uworld reports" section and organize it by subject/system or whatever it is to see what your weak at. If youre not doing so good in pathology which is a bulk of the test, I'd easily recommend going over pathoma alongside Duke's pathoma anki deck. That anki deck made medicine so much clearer for me, it became the building blocks for my current understanding of medicine. Again shoot me a message if you want. There's a lotta variables. Don't stress out so much, you've got lots of time still, and with some targeted studying and a game plan you can make it happen
+
+
+Post 132:
+    Link: https://www.reddit.com/r/step1/comments/1mvao7q/results/
+    Title: Results
+    Date: 20/08/2025, 07:07:37
+    Subreddit: r/step1
+
+    Content: After so many failed attempts on fsmb, ( it shows null on results option ), when are we getting an official mail? Probably about an hour or two ?
+    Comments: 1. User: Any update? 1. User: Nai mails till now 2. User: How are we supposed to assess results if can’t even login to intlhealth due to sign off error 3. User: Hey it showed tht fail first for you? 1. User: And now it shows nothing? 2. User: It shows null 1. User: But is showed fail first? 4. User: you tested on? 1. User: 5th aug 1. User: did you create your fsmb account just today or earlier? 1. User: Todayyy 1. User: maybe thats the issue otherwise who tested on 7th august also got their result on fsmb 1. User: Yess I think so tooo 5. User: At what time are we supposed to get the email? 6. User: 🙄 I have work in early in the morning...are you sure the result will be out? my time zone is in the opposite end. 7. User: i gave my exam on 5 aug, and i saw my result on famb 1. User: Hey did u get the email? 1. User: no i checked on fsmb 8. User: Did anyone get a fail on there FSMB 1. User: Yes i got a fail but not in that response bar..don’t know I kinda fucked up the trick or something and it was my 2nd attempt so I thought it shows last attempt result or something!!! 9. User: I got a fail on fsmb but i think i did a good job in the exam and i get good score on nbme and free 120 should i rely on the fsmb result !!!? Realy i need an answer 🥹
+
+
+Post 142:
+    Link: https://www.reddit.com/r/step1/comments/1mlccky/should_i_sit/
+    Title: Should I sit?
+    Date: 08/08/2025, 21:57:57
+    Subreddit: r/step1
+
+    Content: Canadian (M2) writing for US fellowship opportunity, **not** applying to US residency.  Did \~1/3 of Bootcamp and all of Pathoma. No anki. UWorld: 46% correct and 13% complete.  Got 51% on free 120 today.  Scheduled for August 18 (10 days), and going on vacation August 19 until start of Clerkship.  Worried that if I sit, I will fail, and won't be competitive for surgical US fellowships.  Current eligibility is May-August, could extend to September-November but then it overlaps with clerkship/shelf exams (Family Med &amp; Psych).  Option 1: Sit.  Option 2: Extend test eligibility.  Option 3: Give up (potentially write in residency).
+    Comments: 1. User: No you should not. Keep studying 2. User: Option 2. Since you have scored 51% on your free 120 and it is not wise to sit for step 1 rn so extend your eligibility period and do uworld atleast 60-70%. Good luck! 3. User: postpone i don't think you should take risk 4. User: I would definitely post pone. How were your NBMEs? 5. User: Those scores are not high enough, you need to be atleast mid 60s to be comfortable sitting. The questions are not 1&lt;&gt;1, the concepts might stay the same but are asked in different ways. So if you don't achieve a high score on the practice sets, it usually means you haven't mastered the overarching content which will be asked in a unique way during the test 6. User: absolutely not. 51% on free 120 will almost guarantee a Fail. Aim for 2 NBME &gt; 65% at the very least.
+
+
+Post 160:
+    Link: https://www.reddit.com/r/step1/comments/1meq108/took_step_for_the_last_time_now_i_cant_stop/
+    Title: Took STEP for the last time… now I can’t stop overthinking. Anyone else pass after this?
+    Date: 01/08/2025, 04:26:42
+    Subreddit: r/step1
+
+    Content: USMD. Took STEP on July 25—my fourth and final attempt.  Scores before test: NBME 26: 73.5% NBME 27: 71% NBME 30: 72% NBME 31: 70% (3 days before the test) Free 120: 71% (1 day before the test)  Felt confident on test day. Flagged ~15 per section. Only the last block felt rough.  After the test, I started remembering a ton of questions—first time that’s ever happened to me. I remembered 49 I’m sure I got right, 16 I know I got wrong, and 6 I’m unsure about. I deleted the list to protect my mental health.  Now I’m stuck in the “what if I failed my last chance?” loop. Anyone been here before and still passed?
+    Comments: 1. User: PREP summary: 1st attempt: Underprepared, no solid NBME prep. 2nd &amp; 3rd: Did tutoring, but mental health tanked (lost a sibling). Took a break, worked managing influencers, then slowly got back to studying. Did UWorld (3rd round), made Anki from incorrects, watched 300+ Mehlman videos, and reviewed his PDFs. Also, two days and the day before the test I reviewed all my NBME incorrects from the newer NBMEs. 2. User: I'm praying for you &lt;3 I hope and pray you get that P 3. User: reviews on mehlmann videos 1. User: I really recommend it because he dissects the topics perfectly. Explaining common presentations in the test of each one of the options listed so it’s a great tool that can be used to eliminate incorrects on test day and also… answer correctly. 1. User: one can only rely on gim) 4. User: Are u a USMD 1. User: Yes 1. User: Wishing you the best, stay positive and hopeful 5. User: How is exam feel compare with NBME, any repeats questions? 6. User: Did you pass?
+
+
+Post 171:
+    Link: https://www.reddit.com/r/step1/comments/1mcfc3u/took_the_exam_yesterday/
+    Title: Took the exam yesterday
+    Date: 29/07/2025, 13:00:43
+    Subreddit: r/step1
+
+    Content: Did anyone else take the exam yesterday or recently and also feel like they failed? I feel like I guessed on a lot.
+    Comments: 1. User: same… it was brutal 2. User: Sameeee tested today I also feel like I failed I too guessed so many so kinda scared 3. User: That's how you feel usually. You ll pass. 4. User: Results when? 1. User: 2-3 weeks 5. User: Exam in 3 days Which system were heavily tested in ur exam? Wt shpuld i focus more on ? 1. User: Risk factors, micro, pharm. Study ecgs too
+
+
+Post 176:
+    Link: https://www.reddit.com/r/step1/comments/1mavbfd/from_failing_my_first_nbme_to_passing_step_1/
+    Title: From failing my first nbme to passing step 1
+    Date: 27/07/2025, 16:33:09
+    Subreddit: r/step1
+
+    Content: Hey everyone I am an IMG , I sat for step 1 on July the 3rd and I got my result two weeks after and it was a Pass thank God 🙏🏻  I wanted to share what worked for me and really elevated the way I study and my scores on the nbmes.  My whole prep took about 8 months with the last 2 being dedicated. I started out by watching bnb and solving a block of uworld a day (ofc I was very slow at first and some days I wouldn’t even solve 20) and I wouldn’t really use FA.  I took my first nbme (25) like 4 months into prep and I got a 57% and that’s when I realized I didn’t really understand what I was studying a couple of weeks after I took nbme 24 and got 50%    I kept on studying and finished a first pass of uw with like 40% correct then I went through my incorrects but would solve almost 80-120 qs a day . 2 months before my exam I took UWSA 2 and got 66% which is very good but I changed alot of my answers which showed me I wasn’t confident in my answers and that terrified me.   That’s when I went back to nbme 20 and started solving from there gradually  I would screenshot my wrong answers in nbmes and would constantly revise them. During that time I also started going through mehlman’s pdfs, I practically read every one while simultaneously checking FA and I would integrate 2 hours of anki every morning followed by revising my nbme mistakes and then I would go on to revise a system from mehlman+FA.  Honestly that was when my scores were getting higher  Nbme 27: 66% Nbme 28: 75% Nbme 29: 72% Nbme 30: 74% Nbme 31: 72% New free 120: 78% Old free 120: 83%  I took these a week apart from one another at first and as my exam got closer I would solve one every 3 days.  During my last month I watched a lot of dirty medicine videos on everything I didn’t quite understand and I watched Hyguru’s entire playlist on high nbme concepts there was also a pdf posted on this subreddit titled 200 concepts which helped me a lot too!  To sum up , my sources were:  FA+mehlman (I would say were the reason I got better) + uworld + sketchy micro and pharma+ anki + dirty medicine videos + Hyguru + pathoma first 3 chapters   My advice is: don’t study randomly because eventually it will catch on and show , create a routine and stick to it and if you’re noticing that you’re not performing as you’d hope find out what you are doing wrong and fix it don’t hope that it will magically go away.  Exam Day:  I took melatonin the night before so I had a good nights sleep and they made me start immediately  The first block was pretty difficult ngl and I remember thinking I want to take a break to go cry in the bathroom but after I finished it I decided to go on to the second block and I would take a break after each block. The questions were a mix between being very clear or being very vague and a lot of SOAP qs ,ecgs and xrays  and half of the exam felt like I was interpreting labs so if you can memorize those values it would save you some time and almost no neuroanatomy, and the other half felt like risk factors qs and although I read mehlman’s pdf for risk factors I felt like the questions were too circumstantial so you have to think about every particular case but overall I would say the free 120 is the most representative .  When I finished I was very relieved and kinda happy that I’m done with it but I couldn’t remember how I was doing during it because it is so stressful and you have to keep solving taking a break going back solving etc..  There were some easy questions some medium ones and ones that were very long and had options that I didn’t even know. And thats where I say keeping calm and trusting yourself and your study even if you feel like you don’t know what youre doing.  The first week after my test was okay but the second week I started to doubt everything and think that I didn’t do good especially that I couldn’t remember how I was solving and really was having nightmares about failing but thankfully it came out and it was a pass.  Bottom line when people say trust yourself nbmes it’s for a good reason and if you don’t think you are at the point you want to be take step back and see what you’re doing wrong.  In the end if you put it the work and believe in yourself you will get there , don’t think you’re the only one who’s thinking they have it bad or that you’re the odd one out who will fail despite good scores and also dont believe too much to what people say( some say they had bad scores and still passed and vice versa but these are only outliers you don’t have to be like them if you really worked for it) and I hope everyone who worked for this gets that P!!     [200 concepts pdf](https://www.reddit.com/r/step1/s/jsNtDB3XgQ)
+    Comments: 1. User: Also during my breaks I would go to the bathroom even if I didn’t feel like it trust me and I brought coffee and some protein bars which I really didn’t have time to finish I would just take some bites and I would stretch and do some squats wash my face and kinda jump in place Time management during the exam is crucial I would say, don’t mark too many qs cuz it would freak you out and be quick in your breaks because the first one I took was like 13 mins long and I thought I was quick lol so the rest I would literally spring out and in. Also keep a water bottle with you inside but don’t drink too much! Even if you panick and find the block you’re solving very difficult stay calm and remember how much you studied and that everyone went through this and faced these challenges and most of them passed so you will too! 2. User: Where to find hyguru 200 pdf please? 1. User: Up 2. User: This is hyguru’s playlist https://www.youtube.com/playlist?list=PL6fmgMv5jwqJgIo95SW-cFFb4d8rn3PNU I will try to link the 200 concepts pdf asap 1. User: Yes, I saw his playlist, very good. Please attache pdf if you can. Thank you for your response 1. User: Hey The pdf is attached at the bottom of the post 3. User: I’m practically done with 88% uworld at 41%. feels like I know nothing. I did random and timed without using FA. got apprehensive started doing Mnemosyne deck only instead of reading FA. now only doing this as a first pass of FA. ditched uworld. will sit for nbmes after going throug...
+
+
+Post 186:
+    Link: https://www.reddit.com/r/step1/comments/1m80kst/thoughts_that_everyone_has_before_the_exam_that/
+    Title: Thoughts that everyone has before the exam( that are totally normal)
+    Date: 24/07/2025, 07:16:50
+    Subreddit: r/step1
+
+    Content: 1. “I forgot everything.” , no you didn’t. It’s just adrenaline, relax 2. “I should’ve studied that more.” ,  No one studies everything and you don’t need to know it all 3. “I’m not ready.” , You’re never 100% ready. No one is, so just trust it 4. “What if I fail?” , You trained for this. Statistically, you’re fine. 5. “Let’s just get this over with.” ,  And that’s okay too.
+    Comments: 1. User: So true. I also get the same thoughts when i am going to give an exam 2. User: Literally me. Exam on Monday 😅🙏🏽 3. User: this is so true at some point i had to just accept i knew what i knew and just get it over with while trusting the work i put into studying for this hell of a beast exam
+
+
+Post 198:
+    Link: https://www.reddit.com/r/step1/comments/1m6lh4b/help_intealth/
+    Title: Help intealth
+    Date: 22/07/2025, 15:09:41
+    Subreddit: r/step1
+
+    Content: I registered &amp; took step -1 in 2021 - failed .  After long gap planning to take step again in upcoming triad .  How to transfer my account to intealth ?  What are the steps ?  Do i need to apply form 186/ 183 again ?  Thanks in advance
+    Comments: 1. User: [removed] 1. User: Need to apply ?
+
+
+Post 199:
+    Link: https://www.reddit.com/r/step1/comments/1m6cabw/step_1_experience_non_us_img/
+    Title: step 1 experience , non US IMG
+    Date: 22/07/2025, 09:05:54
+    Subreddit: r/step1
+
+    Content: hey guys, i decided to make a write up post of my experience. hopefully this might help someone!   **background**: im a NON US IMG. my med school is 5 yrs long, im in my final year now   **timeline:** started preparing in my 3rd year. i had a very discontinuous timeline because i was trying to balance my med school studies + pass those exams alongside step 1 prep. overall, it took me 7-8 ish months to do 2-3 passes of the material i was using, 80% UWORLD. had a health issue which set me back and my NBMEs around the time i intended to take my exam were 68-69%. i was advised to go for the exam when it was 70%+ so, i postponed. 4th year med school starts and we have shelf exams.. so i took the exam  6 months later alongside 4th year.      i gave myself a second dedicated period of 3 ish weeks and went into the exam with no NBMEs done this time and about 1/2 of free 120 done. passed!  **resources i used.**   *during the 7-8 month period:*   1) ALL OF FIRST AID. memorized this book back to back. a bit excessive but for me personally, it helped with med school grades + built a solid base which i knew would help me for step 2. i did 3 passes of this in this period. i covered all the pharmacology + pathology from first aid as well.   2) ANKING deck \^ i only extracted the first aid cards from this deck. i didnt do all 33,000 cards. only focused on the systems. this is the thing that helped me memorize first aid.   3) Sketchy Micro for microbiology (i extracted sketchy micro cards from the anking deck for this)   4) UWORLD - untimed, tutor mode, went system by system. made my own cards for my wrongs or questions i luckily got right by guessing. did those cards 2-3 times.   pathoma, boards n beyond, xyz did not work for me. i personally didn't like video resources as i lose my attention span very easily.   *what my schedule looked like:*   \- every week i forced myself to cover a system. i knew i wouldn't know ALL of neuro in 1 week but i'm someone that likes going through something over and over again. so i knew i would come back to it and memorise it better in my 2nd pass.   \- so week 1: cover cardio. i would do anking first aid specific cards for cardio. keep up with my reviews everyday. i did micro alongside as well lol just random bug videos + their specific cards.  \- week 2: now i would start cardio UWORLD, make cards from my wrongs. + try to recall information i memorised through first aid. ... the sketchy micro vids continue  \*\* and we would start a NEW system eg GI in week 2 as well.   \^ so whilst i was learning new information, i was also ensuring that i was going back and reviewing information i had previously learned. this is what helped me go through stuff 2-3 times.   a bit intense ik, i'd be reviewing cards or doing something constantly :( (it was worth it tho!)   *my 2nd dedicated period* once i decided to take my exam. i had 21-30 days.   just decided to cover FIRST AID + UWORLD. THATS IT!!!   FIRST AID: i decided to make my own cards and just used the CLOZE feature on anki to block out areas on first aid with little notes on the side to jog my memory on what to recall (attached above!) the acc first aid text would all be blocked out for me to recall. and i would do this for whole systems + try to cover each system in 2-3 days.   UWORLD: i reset all my cards, did 120 questions per day. i was scoring 80-90% per block (initially i was scoring 50-60%) which helped me know my approach on memorising information was working. again, any info. i got wrong, i made flashcards out of it + made sure to review 3 times before my exam.   at this point, i was sick. i didn't do a single NBME, i'd sat 4-5 before and knew i was in a much better position from UWORLD scores. i did do 2 blocks of the new free 120 and score about 88/89 but i can't remember.   and alas, i survived. and so can you!   **post exam thoughts:**  i walked out of it happy, it's doable. everyone makes you think there's no light at the end of the tunnel. "no matter what you do, you'll never make it." but that's not the case. if you put the work in and use the right techniques for you, you will make it! i made the mistake of opening up reddit which made me question my entire existence.. perhaps don't do that.  **my advice:**   1. stick to a couple of primary resources (1/2 max) \[in my case, first aid + uworld\] and make sure you memorize them well. use secondary resources \[eg for me, sketchy micro, anking\] to help u remember stuff in primary resources. you dont HAVE to use pathoma, boards n beyond in order to pass.   2. use scores to gauge your progress. whilst i didn't use NBMEs towards the end, UWORLD did help me to see how well i remembered the information + helped me w exam pacing  3. don't tell other people irl about your exam prep or the fact that you're sitting it. invites unnecessary judgement, comments  and people in yourT  business. you don't need external pressure. a LOT of this exam is a mental game   4. repetition, repetition, repetition! a lot of this exam is memory based and you need to be able to recall concepts asap. get good at memorising + find out what works for you.   5. whilst it's a pass/fail exam, all of this knowledge is foundational- for your medical school, further board exams, residency. if you don't put the work in now that is deemed "overkill" , you will have to later.   and that concludes my ted talk,    good luck everyone!
+    Comments: 1. User: Congrats!!! 2. User: Congratulations 3. User: Hey man congratulations! You did amazing. I have a question. How did you specifically extract only the first aid cards from Anking 1. User: hey, just send me a msg pls and i'll try to send a screen recording there! it's a bit hard for me to explain on text 😭 4. User: This memorization strategy is not good for a high score. Again everyone has their own way but most people struggle a lot in CK after using this strategy in step-1. 1. User: i mean, you do need to memorize and remember the symptoms, risk factors, pathophysiology of certain conditions in order to treat them later on in step 2. if you don't even remember the disease details of what you're treating, how will you be able to remember the management? it is memory 1. User: Yeah, obviously it is memory, but major chunk of it is problem solving and pattern recognition. The exam majorly wants to test your application not recall. 1. User: yeah, so you memorise. and then you apply the information using questions. you wouldn't be able to apply the information if you don't remember it 2. User: problem solving by ruling out differentials e.g. you wouldn't be able to rule out conditions if you don't know what their defining features are, lab values etc.
+
+
+Post 200:
+    Link: https://www.reddit.com/r/step1/comments/1m5spgk/matched_into_a_categorical_acgme_residency_after/
+    Title: Matched Into a Categorical ACGME Residency After Failing — Here to Help Other IMGs and Students!
+    Date: 21/07/2025, 16:38:22
+    Subreddit: r/step1
+
+    Content: Hey everyone,  I’m a US IMG who’s been through it all — I took Step 1 twice and Step 2 three times, and despite every hurdle, I matched into a categorical ACGME-accredited residency.  I know how isolating, confusing, and stressful this process can be — especially if things don’t go as planned. But I’ve learned the strategies, resources, and mindset shifts that helped me overcome these obstacles, and I want to help others do the same.  Whether you’re: 	•	Preparing for Step 1 or 2 	•	Struggling with test anxiety or low scores 	•	An IMG wondering how to build your CV 	•	Applying to residency and don’t know where to start  I offer 1-on-1 Zoom or phone sessions for $50/hr, where I give personalized, no-fluff guidance and real talk from someone who’s walked the path.  PM me if you want to chat or have questions — I’d love to support you in any way I can.  You’re not alone in this.
+    Comments: 1. User: What specialty did you match? Got my step 1 fail today
+
+
+Post 201:
+    Link: https://www.reddit.com/r/step1/comments/1m5ravi/step_1_post_exam/
+    Title: Step 1 post exam
+    Date: 21/07/2025, 15:46:03
+    Subreddit: r/step1
+
+    Content: I just took USMLE step 1 exam, and went out absolutely obliterated, demolished, crushed and etc. Like everybody says, trust your scores, the exam is like another NBME... to be honest it was definitely like something else. I get it, I don't want to be the one to cause anxiety to people who haven't taken the test (so please if you're about to take the exam, leave this post and probably also reddit as a whole), I mostly want advice from people who have taken their step 1 exams. My scores one month pre exam were  NBME 25 - 79% NBME 26 - 82% NBME 27 - 79% NBME 28 - 89% NBME 29 - 86% NBME 30 - 82% NBME 31 - 83% UWSA 1 - 73% UWSA 2 - 74% UWSA 3 - 75% Free120 - 79%   I know scores may sound good in theory, but I how no idea if that is very helpful in my situation. The thing if I pass or fail is completely up to my exam performance right now, not my prior scores. And during that exam, I really didn't feel any good or even normal doing the questions. I was flagging at least 10 questions per blocks, so just to guess them at the end, as I didn't have any idea what these were even about. Tell me what to do before the results come out. I really want to come back to this post and say, that I have passed and say that I exaggerated everything, that it was my post exam anxiety writing this reddit post. But I have no clue how 2 weeks of waiting are gonna be like.   P.S: I got my results, and I paassed!!!
+    Comments: 1. User: i had very similar nbme scores and i felt just as bad leaving the exam hall. it really felt nothing like any of the nbmes or the free 120. i hope what people say is true and we pass. 1. User: I hope that too, are you still waiting for your results? I took the exam 14/7
+
+
+Post 204:
+    Link: https://www.reddit.com/r/step1/comments/1m3x735/please_help/
+    Title: Please help ?
+    Date: 19/07/2025, 11:11:34
+    Subreddit: r/step1
+
+    Content: So i gave my step 1 in june and failed now i plan on giving it again in november  If i wait till 20th will i have to pay 560 for ecfmg certification 200 for credential verification and then book step 1 for 695 Or  Should i book my triad now as it ll cost me 1020 ( also is retake fees same ? Anyone whose given exam twice is the method same as 1st time ?)
+    Comments: 1. User: Yes, retake fees are the same as the first time. $1020, when you reapply. Nothing different.
+
+
+Post 212:
+    Link: https://www.reddit.com/r/step1/comments/1m1qgkz/fail_last_attempt/
+    Title: Fail last attempt
+    Date: 16/07/2025, 19:22:12
+    Subreddit: r/step1
+
+    Content: No content found.
+    Comments: 1. User: You failed your most recent attempt or did you fail your last allowed attempt/can't take it anymore? If you can't take it, you have to find another career path. If you just failed your first attempt, you need to find your weaknesses. What were your NBME scores like? 2. User: I’m so sorry this happened to you
+
 
